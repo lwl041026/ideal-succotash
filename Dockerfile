@@ -10,9 +10,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # 复制项目代码
 COPY server.py .
-COPY index.html .
-COPY manifest.json .
-COPY sw.js .
 
 # 云托管默认暴露 8080 端口
 EXPOSE 8080
